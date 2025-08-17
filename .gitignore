@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.so
+
+# Virtual environment
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Environment / Secrets
+*.env
+.env.*
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# macOS / Windows
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+.history/
+
+# PyCharm
+.idea/
+
+# Logs
+*.log
+logs/
+debug.log
+
+# Data files (optional, if you keep large datasets locally)
+data/raw/
+data/processed/
+
+# Outputs
+outputs/
+*.png
+*.jpg
+*.jpeg
+
+# Cache
+.cache/
